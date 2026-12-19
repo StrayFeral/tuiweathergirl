@@ -4964,7 +4964,7 @@ class WeatherForecaster:
         assessments: dict[int, str] = {
             50: "Good",
             100: "Moderate",
-            150: "Unhealthy for Sensitive Groups",
+            150: "Unhealthy for some",
             200: "Unhealthy",
             300: "Very Unhealthy",
         }
@@ -6280,7 +6280,7 @@ class ColorViews(Views):
             "Good": "good",
             # -------------------- yellow
             "Moderate": "important",
-            "Unhealthy for Sensitive Groups": "important",
+            "Unhealthy for some": "important",
             # -------------------- red
             "Unhealthy": "error",
             "Very Unhealthy": "error",
