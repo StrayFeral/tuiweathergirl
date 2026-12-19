@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-19
+
+### Fixed
+- Github issue #3: Long air quality index description
+
 ## [2.0.0] - 2026-11-10
 
 ### Changed
