@@ -10,7 +10,7 @@
 
 ## CONTENTS
 
-`CURRENT APPLICATION VERSION: v2.0.0`
+`CURRENT APPLICATION VERSION: v2.0.1`
 
 - [Download](#download)
 - [Description](#description)
